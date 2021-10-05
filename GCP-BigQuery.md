@@ -14,3 +14,5 @@ https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-la
 - Delete tables and views
 - Create and delete row-level access policies
 
+## Compete with AWS
+- [Compete with Redshift](https://aws.amazon.com/cn/blogs/big-data/fact-or-fiction-google-big-query-outperforms-amazon-redshift-as-an-enterprise-data-warehouse/)
