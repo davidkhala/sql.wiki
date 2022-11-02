@@ -2,4 +2,8 @@
 SQL-compatible access to relational, semi-structured, and nested data.
 
 ## Adopter
-- AWS DynamoDB
+- AWS
+  - DynamoDB
+  - Glue
+  - Redshift
+  - QLDB
