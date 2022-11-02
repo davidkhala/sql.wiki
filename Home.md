@@ -1,1 +1,1 @@
-Welcome to the Standard-SQL wiki!
+Welcome to the SQL wiki!
