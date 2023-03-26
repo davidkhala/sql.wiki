@@ -7,3 +7,5 @@
   - 基于Haskell
 - https://github.com/andialbrecht/sqlparse
   - 基于Python
+- https://calcite.apache.org/
+  - 基于java
