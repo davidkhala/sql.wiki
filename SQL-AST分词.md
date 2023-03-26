@@ -5,3 +5,5 @@
   - 基于Java
 - https://github.com/uber/queryparser
   - 基于Haskell
+- https://github.com/andialbrecht/sqlparse
+  - 基于Python
