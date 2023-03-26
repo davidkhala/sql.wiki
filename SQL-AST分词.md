@@ -3,3 +3,5 @@
   - 基于Go
 - https://open.hand-china.com/hzero-docs/v1.3/zh/docs/development-component/starter/sqlparser/
   - 基于Java
+- https://github.com/uber/queryparser
+  - 基于Haskell
