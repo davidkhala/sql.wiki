@@ -14,3 +14,5 @@
 - antlr4
   - [grammars-v4原生支持SQL](https://github.com/antlr/grammars-v4/tree/master/sql)
   - antlr4只需要g4语法文件的，可以生成各种语言的代码
+- https://github.com/tree-sitter/tree-sitter
+  - 之父DKWings推荐
