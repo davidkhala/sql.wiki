@@ -11,9 +11,7 @@
   - 基于java
 - https://github.com/DTStack/dt-sql-parser
   - js, 基于antlr4
-- antlr4
-  - [grammars-v4原生支持SQL](https://github.com/antlr/grammars-v4/tree/master/sql)
-  - antlr4只需要g4语法文件的，可以生成各种语言的代码
+- [antlr4](https://github.com/davidkhala/AST/wiki/ANTLR)
 - https://github.com/tree-sitter/tree-sitter
   - 丝小蕊推荐
   - [社区SQL测试](https://github.com/DerekStride/tree-sitter-sql/tree/main/test/corpus)
