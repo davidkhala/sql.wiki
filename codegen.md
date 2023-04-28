@@ -1,2 +1,4 @@
 - https://codebeautify.org/sql-code-generator
 - [AI 2 SQL](https://app.ai2sql.io/)
+  - $7 / month
+- 
