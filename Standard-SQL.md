@@ -1,11 +1,11 @@
 # Join, union
 Join
 - is used in order to combine two or more tables based on common property (`ON` clause)
-- horizontal merge
+- horizontal columns merge
 
 Union
 - is used when there is a need to produce a conjunction/combined result of two SELECT statements.
-- vertical merge 
+- vertical rows merge 
 
 # Reference
 - [eBook](https://en.wikibooks.org/wiki/Structured_Query_Language)
