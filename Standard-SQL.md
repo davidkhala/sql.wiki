@@ -1,3 +1,5 @@
+# Insert
+- `INSERT INTO` is the ANSI standard, but the `INTO` here is optional in mysql, SQL server and teradata
 # Join, union
 Join
 - is used in order to combine two or more tables based on common property (`ON` clause)
