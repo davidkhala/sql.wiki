@@ -14,3 +14,6 @@ Developers can take advantage of capabilities of below and all executed at the d
 - MariaDB 10.3
 - Oracle
 - Postgre
+
+# Learning
+https://www.tutorialspoint.com/plsql/plsql_triggers.htm
