@@ -8,5 +8,5 @@ aka. T SQL
 
 
 ### Variable
-- Cannot be used in `DROP` statements.
+- Cannot be used outside of `SELECT`
   - solution: you need to use dynamic SQL for the purpose.
