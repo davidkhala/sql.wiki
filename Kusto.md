@@ -1,5 +1,5 @@
 - [source](https://github.com/microsoft/Kusto-Query-Language)
-- [doc](https://github.com/davidkhala/azure-utils/wiki/Kusto)
+- [doc](https://learn.microsoft.com/en-us/kusto/query/)
 - Not SQL complaint
 - A Kusto query doesn’t write any data
 
